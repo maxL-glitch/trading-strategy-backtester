@@ -5,7 +5,7 @@ historical stock data and compares it against a simple buy-and-hold approach.
 
 ## What it does
 
-The strategy is a classic momentum rule:
+The strategy is a simple momentum rule:
 
 - **Hold** the stock when its short-term (20-day) moving average is above its
   long-term (50-day) moving average
